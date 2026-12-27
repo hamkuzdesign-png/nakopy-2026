@@ -221,7 +221,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.-->
 #glass main:after{background-image:linear-gradient(90deg,#031534aa, #03153466 46%, transparent 76%),var(--new)}
 #glass article.friday{left:8%;width:57%}
 #glass .friday h1{line-height:1.04;margin:2.5cqh 0 0}
-.friday strong{font:normal min(16cqw,20cqh)/1.14 Georgia;color:#ffdc8d}
+.friday .anya{white-space:nowrap}.friday .anya img{width:5.1cqw;height:5.1cqw;border-radius:50%;object-fit:cover;vertical-align:-.72cqw;margin-left:1.15cqw;opacity:.92;box-shadow:0 0 0 .11cqw #ffe1af80}.friday strong{font:normal min(16cqw,20cqh)/1.14 Georgia;color:#ffdc8d}
 ol{list-style:none;padding:0;margin:0;width:90%}
 .avatar{display:inline-grid;place-items:center;align-self:center;flex:none;width:min(5.3cqw,7.4cqh);aspect-ratio:1;border:1px solid #ffdc8d9c;border-radius:50%;margin-right:1.55cqw;background:#243955;color:#ffedc8;font:500 min(2.6cqw,3.8cqh) Georgia;overflow:hidden}
 .avatar img{width:100%;height:100%;object-fit:cover}
@@ -353,7 +353,7 @@ function show(j){
  main.style.setProperty('--old',backgrounds[1-i]);main.style.setProperty('--new',backgrounds[i]);
  main.classList.add('switch');void main.offsetWidth;main.classList.remove('switch');
  art.classList.toggle('friday',i===1);
- art.innerHTML=i===0?rank:'<h1>В 2026 году Аня<br><strong>48</strong> раз<br>поздравила нас<br>с пятницей!</h1>';
+ art.innerHTML=i===0?rank:'<h1>В 2026 году <span class="anya">Аня<img src="'+avatars["Аня"]+'" alt=""></span><br><strong>48</strong> раз<br>поздравила нас<br>с пятницей!</h1>';
  if(!i)personal();if(!reduce.matches)art.animate([{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'none'}],{duration:480});
  window.panelSync();
 }
